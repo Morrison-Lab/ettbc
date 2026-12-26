@@ -1,6 +1,11 @@
 # ettbc (development version)
 
 * Added `AGENTS.md` and `.claude/settings.json` so AI coding agents load the shared lab rules from [`Morrison-Lab/ai-config`](https://github.com/Morrison-Lab/ai-config); both are excluded from the package build.
+
+* The documentation check no longer fails when a newer `roxygen2` only rewrites
+  the `Config/roxygen2/version` or `RoxygenNote` field in `DESCRIPTION`.
+  It still fails on any other change to `DESCRIPTION`, `NAMESPACE`, or `man/`.
+
 * Updated the reusable GitHub Actions workflows to call `Morrison-Lab/gha`
   instead of `d-morrison/gha`, following that repository's move.
   Actions does not follow repository-rename redirects for `uses:`, so the
