@@ -1,5 +1,9 @@
 # ettbc (development version)
 
+* The documentation check (`R-check-docs.yml`) now calls the shared `check-extra.yml` workflow
+  in [`Morrison-Lab/gha`](https://github.com/Morrison-Lab/gha) instead of carrying its own copy.
+  It checks the same files as before.
+
 * The documentation check no longer fails when a newer `roxygen2` only rewrites
   the `Config/roxygen2/version` or `RoxygenNote` field in `DESCRIPTION`.
   It still fails on any other change to `DESCRIPTION`, `NAMESPACE`, or `man/`.
