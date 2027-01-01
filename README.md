@@ -95,7 +95,7 @@ head(long[, c("id", "arm", "month", "month2", "dead_t1")])
 ```
 
 See the article [“Using
-ettbc”](https://ucdavis.github.io/ettbc/articles/using-ettbc.html) for the
+ettbc”](https://morrison-lab.github.io/ettbc/dev/vignettes/articles/using-ettbc.html) for the
 full walkthrough.
 
 ## Development

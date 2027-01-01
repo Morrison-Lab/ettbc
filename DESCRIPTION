@@ -1,6 +1,6 @@
 Package: ettbc
 Title: Emulating a Target Trial for Breast Cancer Screening
-Version: 0.0.0.9039
+Version: 0.0.0.9040
 Authors@R: c(
     person(
       given = "Douglas Ezra",
@@ -20,7 +20,7 @@ Description: Implements the clone-censor step of the target trial emulation
     estimate marginal survival curves via g-computation, and extract mammogram
     events from Medicare claims data.
 License: MIT + file LICENSE
-URL: https://github.com/ucdavis/ettbc, https://ucdavis.github.io/ettbc/
+URL: https://github.com/ucdavis/ettbc, https://morrison-lab.github.io/ettbc/
 BugReports: https://github.com/ucdavis/ettbc/issues
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
