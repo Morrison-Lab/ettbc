@@ -7,13 +7,16 @@ on:
     branches:
       - main
 
-permissions:
-  contents: read
+permissions: {}
 
 jobs:
   check:
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: read
     # Dependabot's updates of action pins change neither the package nor NEWS.md.
     if: github.event.pull_request.user.login != 'dependabot[bot]'
-    uses: Morrison-Lab/gha/.github/workflows/check-news.yml@v1
+    uses: Morrison-Lab/gha/.github/workflows/check-news.yml@v3
     with:
       changelog: NEWS.md
