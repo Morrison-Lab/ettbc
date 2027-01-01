@@ -11,6 +11,6 @@ jobs:
   check:
     # Dependabot's updates of action pins change neither the package nor NEWS.md.
     if: github.event.pull_request.user.login != 'dependabot[bot]'
-    uses: Morrison-Lab/gha/.github/workflows/check-news.yml@v1
+    uses: Morrison-Lab/gha/.github/workflows/check-news.yml@v2
     with:
       changelog: NEWS.md
