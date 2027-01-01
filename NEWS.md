@@ -1,5 +1,13 @@
 # ettbc (development version)
 
+* The documentation of the development version is now at <https://morrison-lab.github.io/ettbc/dev/>.
+  The old addresses redirect there.
+  A later release will get a copy of its own, and a menu lists the versions.
+  The site is now built by the shared `altdoc-multiversion-docs.yml` workflow
+  in [`Morrison-Lab/gha`](https://github.com/Morrison-Lab/gha):
+  one job builds it with a token that can only read, and a second job deploys it.
+  The links to the site in the README and in `DESCRIPTION` now name its current address.
+
 * The workflows now ask for only the permissions that they need.
   Apart from the Copilot setup, the checkout steps in this repository's own workflow files
   no longer store the job's token.

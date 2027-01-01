@@ -12,7 +12,7 @@ Implements the clone-censor step of the target trial emulation methodology for s
 Useful links:
 \itemize{
   \item \url{https://github.com/ucdavis/ettbc}
-  \item \url{https://ucdavis.github.io/ettbc/}
+  \item \url{https://morrison-lab.github.io/ettbc/}
   \item Report bugs at \url{https://github.com/ucdavis/ettbc/issues}
 }
 
