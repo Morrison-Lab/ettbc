@@ -264,7 +264,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">ettbc <small class="navbar-version text-danger" title="Development version">0.0.0.9040</small></span>
+    <span class="navbar-title">ettbc <small class="navbar-version text-danger" title="Development version">0.0.0.9041</small></span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -290,13 +290,13 @@ ul.task-list li input[type="checkbox"] {
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-version-0.0.0.9040-(dev" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Version: 0.0.0.9040 (dev)</span>
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-version-0.0.0.9041-(dev" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Version: 0.0.0.9041 (dev)</span>
     </a>
-    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-version-0.0.0.9040-(dev">    
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-version-0.0.0.9041-(dev">    
         <li>
     <a class="dropdown-item" href="https://Morrison-Lab.github.io/ettbc/dev/">
- <span class="dropdown-text">0.0.0.9040 (dev)</span></a>
+ <span class="dropdown-text">0.0.0.9041 (dev)</span></a>
   </li>  
     </ul>
   </li>
@@ -581,6 +581,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="ettbc-development-version" class="level1">
 <h1>ettbc (development version)</h1>
 <ul>
+<li><p>The <code>NEWS.md</code> check and the <code>@claude</code> workflow now call the shared workflows at <code>@v3</code>, because <code>@v1</code> of <a href="https://github.com/Morrison-Lab/gha"><code>Morrison-Lab/gha</code></a> gets no more fixes.</p></li>
 <li><p>The documentation of the development version is now at <a href="https://morrison-lab.github.io/ettbc/dev/" class="uri">https://morrison-lab.github.io/ettbc/dev/</a>. The old addresses redirect there. A later release will get a copy of its own, and a menu lists the versions. The site is now built by the shared <code>altdoc-multiversion-docs.yml</code> workflow in <a href="https://github.com/Morrison-Lab/gha"><code>Morrison-Lab/gha</code></a>: one job builds it with a token that can only read, and a second job deploys it. The links to the site in the README and in <code>DESCRIPTION</code> now name its current address.</p></li>
 <li><p>The workflows now ask for only the permissions that they need. Apart from the Copilot setup, the checkout steps in this repository’s own workflow files no longer store the job’s token. The documentation workflow no longer pastes the tag typed for a manual run into a shell command. A new check, <code>lint-workflows.yml</code>, fails a pull request that brings such a problem back.</p></li>
 <li><p>The <code>/document</code> and <code>/style</code> comment commands no longer run a pull request’s code with a token that can write. One job runs the code with a token that can only read, and a second job pushes the changed files. The commands refuse a pull request from a fork, since the workflow’s token cannot push there, and stop when the branch changes while they run.</p></li>
