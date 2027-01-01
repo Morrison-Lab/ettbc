@@ -34,12 +34,10 @@ jobs:
       # claude-code-review.yml via workflow_dispatch after pushing commits;
       # triggering a workflow dispatch needs Actions write, not just read.
       actions: write
-    uses: Morrison-Lab/gha/.github/workflows/claude.yml@v1
-    # Pass secrets explicitly rather than `secrets: inherit`: this caller lives
-    # in the ucdavis org but the reusable workflow is in the d-morrison account,
-    # and cross-owner `inherit` does not reliably forward repo secrets. Explicit
-    # passing reads the caller repo's secrets directly. WORKFLOW_TOKEN is
-    # optional (pushes fall back to GITHUB_TOKEN); it is passed through if present.
+    uses: Morrison-Lab/gha/.github/workflows/claude.yml@v3
+    # Name each secret instead of using `secrets: inherit`, so the called
+    # workflow gets only these two. WORKFLOW_TOKEN is optional: without it,
+    # pushes use GITHUB_TOKEN.
     secrets:
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
       WORKFLOW_TOKEN: ${{ secrets.WORKFLOW_TOKEN }}

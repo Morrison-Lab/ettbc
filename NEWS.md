@@ -1,5 +1,8 @@
 # ettbc (development version)
 
+* The `NEWS.md` check and the `@claude` workflow now call the shared workflows at `@v3`,
+  because `@v1` of [`Morrison-Lab/gha`](https://github.com/Morrison-Lab/gha) gets no more fixes.
+
 * The documentation of the development version is now at <https://morrison-lab.github.io/ettbc/dev/>.
   The old addresses redirect there.
   A later release will get a copy of its own, and a menu lists the versions.
